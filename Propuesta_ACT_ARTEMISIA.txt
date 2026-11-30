@@ -1,0 +1,120 @@
+================================================================================
+AMBIENTE TECNOLÓGICO DE APRENDIZAJE ORIENTADO AL DESARROLLO DE PROCESOS COGNITIVOS
+Propuesta Didáctica y Plantilla de Análisis Cognitivo de Tareas (ACT)
+Plataforma: ARTEMISIA - ¡Crea, Piensa y Descubre con el Arte!
+================================================================================
+
+1. COMENTARIO DE PRESENTACIÓN PARA EL FORO
+--------------------------------------------------------------------------------
+Cordial saludo, compañeros y docente.
+
+Presentamos nuestra propuesta de Ambiente Tecnológico de Aprendizaje "ARTEMISIA: ¡Crea, Piensa y Descubre con el Arte!", diseñada por:
+- [Nombre completo del Participante 1]
+- [Nombre completo del Participante 2]
+- [Nombre completo del Participante 3]
+
+Contextualización:
+El ambiente está dirigido a estudiantes de 4° y 5° de Educación Básica Primaria (edades entre 9 y 11 años), articulando de manera interdisciplinar las áreas de Educación Artística (artes plásticas y escénicas), Lenguaje y Expresión Narrativa, y Ciencias Naturales / Geometría Visual.
+
+Desde los criterios del Análisis Cognitivo de Tareas (ACT), el ambiente no se limita a enlazar recursos TIC, sino que estructura un escenario didáctico progresivo (niveles Básico -> Intermedio -> Avanzado) con demandas cognitivas explícitas, activación de saberes previos, andamiaje formativo y herramientas multi e hipermedia orientadas al desarrollo de procesos cognitivos básicos y superiores: atención selectiva, memoria semántica, percepción analítica, razonamiento hipotético-deductivo, planificación espacial, pensamiento divergente y metacognición.
+
+Enlace accesible para visualizar e interactuar con el ambiente:
+https://ais-pre-lw3uxaammkb2hmqa2c2hhp-453923529620.us-east5.run.app
+
+Adjuntamos la plantilla completa del diseño en formato PDF/documento.
+
+
+2. CONTEXTUALIZACIÓN CURRICULAR Y COGNITIVA DEL AMBIENTE
+--------------------------------------------------------------------------------
+- Título del Ambiente: ARTEMISIA - ¡Crea, Piensa y Descubre con el Arte!
+- Nivel / Escolaridad: 4° y 5° de Educación Básica Primaria
+- Rango de edad: 9 a 11 años
+- Áreas del currículo integradas:
+  1) Educación Artística (Artes Plásticas, Color, Escultura y Teatro de Sombras)
+  2) Lenguaje y Comunicación (Comprensión Auditiva y Construcción Narrativa)
+  3) Ciencias Naturales y Geometría Visual (Luz, Sombra, Mezcla Sustractiva y Formas 2D/3D)
+
+- Objetivo Cognitivo General:
+  Potenciar procesos cognitivos básicos (atención selectiva, percepción visual y auditiva, memoria de trabajo y recuperación de saberes previos) y procesos cognitivos superiores (razonamiento hipotético-deductivo, análisis espacial, planificación ejecutiva, pensamiento divergente y metacognición) mediante tareas interactivas multimodales de experimentación artística.
+
+- Saberes Previos Requeridos (Punto de Partida):
+  1) Identificación intuitiva de colores primarios y figuras geométricas elementales (círculo, triángulo, rectángulo).
+  2) Coordinación visomotora básica para el trazo digital con ratón o pantalla táctil.
+  3) Experiencias cotidianas observando fuentes de luz, proyección de sombras y narraciones breves.
+
+
+3. PLANTILLA DE ANÁLISIS COGNITIVO DE TAREAS (ACT) POR MOMENTOS Y ACTIVIDADES
+--------------------------------------------------------------------------------
+
+[MOMENTO 1 · ACTIVACIÓN DE SABERES PREVIOS Y ATENCIÓN SELECTIVA]
+- Actividad en el Taller: Hoja Interactiva de Saberes Previos + Pizarra Libre de Garabatos 2D
+- Proceso Cognitivo Prioritario: Atención selectiva, coordinación visomotora y recuperación de memoria semántica.
+- Demanda Cognitiva Explícita: Evocar nociones cotidianas sobre color, luz y forma, asociando conceptos plásticos clave (Claroscuro, Mezcla Sustractiva, Sfumato, Descomposición Geométrica) con su principio visual mediante pistas cognitivas graduadas.
+- Nivel de Dificultad: Básico (acorde a 9-11 años).
+- Saberes Previos Activados: Colores primarios, figuras geométricas básicas y vocabulario visual cotidiano.
+- Recursos e Integradores Multi/Hipermedia: Hoja interactiva integrada en ARTEMISIA; articulable con Wordwall y Genially.
+- Rol Activo del Estudiante: Explora libremente el trazo en la pizarra inicial, consulta pistas opcionales y empareja conceptos recibiendo retroalimentación inmediata.
+
+[MOMENTO 2 · EXPLORACIÓN CONCEPTUAL HIPERMEDIA Y PERCEPCIÓN ANALÍTICA]
+- Actividad en el Taller: Museo Virtual Vectorial (Retos de Observación) + Cápsula Sonora / Podcast Interactivo "Las Voces del Claroscuro"
+- Proceso Cognitivo Prioritario: Percepción visual analítica, comprensión auditiva, atención sostenida y comparación.
+- Demanda Cognitiva Explícita: Escuchar episodios narrados con control de velocidad, responder pausas activas de comprensión (estilo Edpuzzle) e inferir la dirección de la luz y la intención emocional en obras maestras (Artemisia Gentileschi, Van Gogh, Leonardo da Vinci).
+- Nivel de Dificultad: Básico.
+- Saberes Previos Activados: Diferenciación entre zonas iluminadas y oscuras, reconocimiento de gestos y expresiones.
+- Recursos e Integradores Multi/Hipermedia: Museo vectorial interactivo, síntesis de voz narrativa con pausas de chequeo, Biblioteca de Artistas, Google Arts & Culture; articulable con Edpuzzle, Prezi y Teachy AI.
+- Rol Activo del Estudiante: Escucha activamente, detiene o ajusta la velocidad del audio, responde preguntas de inferencia visual y compara técnicas artísticas.
+
+[MOMENTO 3 · EXPERIMENTACIÓN ANALÍTICA Y RAZONAMIENTO HIPOTÉTICO-DEDUCTIVO]
+- Actividad en el Taller: Laboratorio de Técnicas de Pintura (Mezclador Sustractivo CMYK) + Retos de Análisis Visual
+- Proceso Cognitivo Prioritario: Razonamiento hipotético-deductivo, control de variables e inferencia causal.
+- Demanda Cognitiva Explícita: Formular primero una hipótesis ("¿qué pareja de pigmentos produce el tono meta?"), dosificar gotas de Cian, Magenta, Amarillo y Blanco/Negro, seleccionar aglutinante (Acuarela, Témpera u Óleo) y regular el porcentaje de dilución (0%-80%) en tres retos progresivos (Básico -> Intermedio -> Avanzado).
+- Nivel de Dificultad: Intermedio.
+- Saberes Previos Activados: Noción intuitiva de mezcla de colores y transparencia del agua.
+- Recursos e Integradores Multi/Hipermedia: Mezclador sustractivo CMYK en tiempo real con prueba de pincelada en canvas; Simulación PhET "Visión del Color"; articulable con Genially.
+- Rol Activo del Estudiante: Predice resultados antes de gotear, manipula variables (pigmento, aglutinante, dilución), verifica sus hipótesis y contrasta la mezcla sustractiva con la luz.
+
+[MOMENTO 4 · SÍNTESIS ESPACIAL, PLANIFICACIÓN EJECUTIVA Y PENSAMIENTO DIVERGENTE]
+- Actividad en el Taller: Atelier de Dibujo Creativo 2D (con Guía de Luz y Formas) + Taller de Escultura Paramétrica 3D
+- Proceso Cognitivo Prioritario: Planificación ejecutiva, descomposición geométrica, rotación/proporción espacial y monitoreo del error.
+- Demanda Cognitiva Explícita: Construir dibujos partiendo de formas geométricas base y proyectando sombras opuestas a una fuente de luz izquierda; posteriormente planificar una escultura en 3 etapas secuenciales (1. Material y cabeza -> 2. Expresión, postura y textura -> 3. Cocción cerámica a 980 °C).
+- Nivel de Dificultad: Intermedio.
+- Saberes Previos Activados: Simetría corporal simple, geometría elemental y relación fuente de luz-sombra.
+- Recursos e Integradores Multi/Hipermedia: Atelier Canvas 2D con historial Deshacer/Rehacer y exportación PNG; Modelador paramétrico SVG exportable; articulable con Canva Educación y Educaplay.
+- Rol Activo del Estudiante: Diseña por etapas, usa Deshacer/Rehacer para autorregular errores, activa o desactiva la guía geométrica y exporta sus creaciones.
+
+[MOMENTO 5 · NARRATIVA MULTIMODAL, FLEXIBILIDAD COGNITIVA Y METACOGNICIÓN]
+- Actividad en el Taller: Teatro de Sombras Interactivo (con Guion Propio y Voz) + Bitácora Metacognitiva
+- Proceso Cognitivo Prioritario: Pensamiento divergente, integración narrativa multimodal y metacognición.
+- Demanda Cognitiva Explícita: Coordinar iluminación escénica (cálida, luna, atardecer, foco), desplazamiento espacial de títeres y redacción de un diálogo dramático propio con reproducción de voz; finalmente registrar en la Bitácora qué estrategia cognitiva le permitió resolver las tareas.
+- Nivel de Dificultad: Avanzado.
+- Saberes Previos Activados: Estructura narrativa básica (inicio, nudo y desenlace) y experiencias previas en las estaciones del taller.
+- Recursos e Integradores Multi/Hipermedia: Escenario interactivo de sombras con síntesis de voz; Bitácora persistente de autorregulación; articulable con Genially, Prezi y Teachy AI.
+- Rol Activo del Estudiante: Orquesta una escena multimodal con voz propia y evalúa conscientemente sus estrategias de aprendizaje.
+
+
+4. RECURSOS DIGITALES LIBRES Y HERRAMIENTAS INTEGRADORAS EVALUADAS CON ACT
+--------------------------------------------------------------------------------
+1) PhET Interactive Simulations - Visión del Color (Universidad de Colorado)
+   URL: https://phet.colorado.edu/es/simulations/color-vision
+   Justificación ACT: Complementa el Laboratorio de Pintura diferenciando mezcla aditiva (luz) de mezcla sustractiva (pigmentos).
+
+2) Google Arts & Culture - Colección Artemisia Gentileschi y Barroco
+   URL: https://artsandculture.google.com/entity/artemisia-gentileschi/m026y2b
+   Justificación ACT: Amplía la Biblioteca de Artistas y el Museo Virtual con obras de alta resolución para entrenar atención al detalle.
+
+3) Genially (Herramienta integradora hipermedia)
+   URL: https://genially.com/es/
+   Justificación ACT: Permite articular misiones secuenciales, botones interactivos y navegación no lineal sin sobrecarga textual.
+
+4) Edpuzzle (Video interactivo con pausas cognitivas)
+   URL: https://edpuzzle.com/
+   Justificación ACT: Sirve de modelo para las pausas activas de comprensión integradas en la Cápsula Sonora de ARTEMISIA.
+
+5) Educaplay / Wordwall (Juegos cognitivos de categorización)
+   URL: https://es.educaplay.com/
+   Justificación ACT: Refuerza memoria semántica, asociación visual y vocabulario plástico con retroalimentación inmediata.
+
+6) Teachy AI / Canva Educación (Andamiaje y producción multimodal)
+   URL: https://www.teachy.app/
+   Justificación ACT: Apoya la adaptación de niveles de dificultad y la creación de portafolios visuales por parte del estudiante.
+================================================================================

@@ -1,0 +1,8 @@
+{
+  "name": "Remix ARTEMISIA - ¡Crea y Descubre con el Arte!",
+  "description": "Web educativa de arte con talleres interactivos de pintura, dibujo, escultura, teatro, museo y sistema de calificaciones Unicor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
